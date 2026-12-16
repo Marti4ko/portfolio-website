@@ -1,0 +1,246 @@
+/* IMPORTANT: Such systems are a good practice in order to be consistent in our design. 
+---01 Typography systems---
+-FONT SIZE SYSTEM (px)
+10 / 12 / 14 / 16 / 18 / 20 / 24 / 30 / 36 / 44 / 52 / 62 / 74 / 86 / 98
+
+-- Font weight:
+ -Default: 
+-- Line height:  
+--Letter spacing:
+   ========================================
+---02 Colors system---
+ - Primary: 
+ #5c7cfa;
+ - Tints: 
+ #f5f8ff;
+ #ecf1ff;
+ - Shades: 
+ #3b5bdb;
+ #4263eb;
+ #3146af;
+ - Accents:
+ - Greys:
+ #fff;
+ #dfdfdf;
+ #777;
+ #595959;
+ #555;
+ #444;
+ #333;
+   ========================================   
+---03 Images---
+ - Source: Unsplash.com, uifaces.co
+   ========================================
+
+---04 Shadows---
+   ========================================
+---05 Border radius---
+   ========================================
+---06 White space---
+ - SPACING SYSTEM (px)
+   2 / 4 / 8 / 12 / 16 / 24 / 32 / 48 / 64 / 80 / 96 / 128
+   */
+/* ================== */
+/* Light mode colors: */
+/* ================== */
+
+:root {
+  --primary: #5c7cfa;
+  --tint-1: #f5f8ff;
+  --tint-2: #ecf1ff;
+  --shade-1: #3b5bdb;
+  --shade-2: #4263eb;
+  --shade-3: #3146af;
+  --white: #fff;
+  --white-s: #fff;
+  --grey-df: #dfdfdf;
+  --grey-7: #777;
+  --grey-59: #595959;
+  --grey-5: #555;
+  --h1: #555;
+  --grey-4: #444;
+  --grey-3: #333;
+}
+
+/* ================= */
+/* Dark mode colors: */
+/* ================= */
+
+.darkmode {
+  --primary: #748ffc;
+  --tint-1: #161b26;
+  --tint-2: #1e2638;
+  --shade-1: #5c7cfa;
+  --shade-2: #2b3d8f;
+  --shade-3: #1e2b6b;
+  --white: #11141d;
+  --white-s: #fff;
+  --grey-df: #262c3a;
+  --grey-7: #8c95a6;
+  --grey-59: #adb5bd;
+  --grey-5: #ced4da;
+  --h1: #f5f8ff;
+  --grey-4: #e9ecef;
+  --grey-3: #f8f9fa;
+}
+
+/* ===================== */
+/* General modifications */
+/* ===================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+*:focus {
+  outline: none;
+  box-shadow: 0 0 0 0.8rem rgba(186, 200, 255, 0.85);
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-family: "Rubik", sans-serif;
+  font-weight: 400;
+  line-height: 1;
+  color: var(--grey-5);
+}
+
+.container {
+  max-width: 120rem;
+  margin: 0 auto;
+  padding: 0 3.2rem;
+}
+
+.grid {
+  display: grid;
+  row-gap: 6.4rem;
+  column-gap: 6.4rem;
+}
+
+.grid:not(:last-child) {
+  margin-bottom: 9.6rem;
+}
+
+.grid--2-cols {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.grid--3-cols {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.grid--4-cols {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.grid--2-rows {
+  grid-template-rows: repeat(2, 1fr);
+}
+
+.heading-primary {
+  font-size: 4.8rem;
+  line-height: 1.05;
+  margin-bottom: 3.2rem;
+  font-weight: 700;
+  color: var(--h1);
+  letter-spacing: -0.5px;
+}
+
+.secondary-heading {
+  font-size: 3.6rem;
+  color: var(--grey-3);
+  margin-bottom: 3.6rem;
+}
+
+.subheading {
+  display: block;
+  font-size: 1.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--shade-1);
+  margin-bottom: 1.6rem;
+  letter-spacing: 0.75;
+}
+
+.btn,
+.btn:link,
+.btn:visited {
+  font-size: 2rem;
+  font-weight: 500;
+  text-decoration: none;
+
+  display: inline-block;
+  padding: 1.6rem 3.2rem;
+  border-radius: 9px;
+  border: none;
+  cursor: pointer;
+
+  transition: all 0.2s;
+}
+
+.btn--full:link,
+.btn--full:visited {
+  color: var(--white-s);
+  background-color: var(--shade-2);
+}
+
+.btn--full:hover,
+.btn--full:active {
+  background-color: var(--shade-1);
+}
+
+.btn--outline:link,
+.btn--outline:visited {
+  background-color: var(--white);
+  color: var(--grey-5);
+}
+
+.darkmode .btn--outline:link,
+.darkmode .btn--outline:visited {
+  border: 1px solid var(--grey-df);
+}
+
+.btn--outline:hover,
+.btn--outline:active {
+  background-color: var(--tint-2);
+  box-shadow: inset 0 0 0 3px var(--white);
+}
+
+.btn--form {
+  grid-column: 1 / -1;
+  background-color: var(--shade-2);
+  color: var(--white-s);
+}
+
+.btn--form:link,
+.btn--form:visited {
+  align-self: end;
+  padding: 1.2rem;
+}
+
+.btn--form:hover,
+.btn--form:active {
+  background-color: var(--shade-1);
+  color: var(--white-s);
+}
+
+/* ============== */
+/* Helper classes */
+/* ============== */
+
+.margin-right-sm {
+  margin-right: 1.6rem !important;
+}
+
+.margin-bottom-md {
+  margin-bottom: 5.8rem;
+}
+
+.center-text {
+  text-align: center;
+}

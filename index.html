@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="bg-BG">
 
     <head>
         <meta charset="UTF-8">
@@ -8,17 +8,18 @@
         Every new project is way to excel his skills and improve the overall quality of his work. For now he is open to work for free
         because his aim is to expand his portfolio and experience." />
 
+        <link rel="stylesheet" href="CSS/general.css">
         <link rel="stylesheet" href="CSS/style.css">
 
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
         <link
             href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
             rel="stylesheet">
 
         <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
         <script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"></script>
+        <script defer src="JS/darkmode.js"></script>
         <title>Martin Donchev</title>
     </head>
 
@@ -31,14 +32,20 @@
             <nav class="main-nav">
                 <ul class="main-nav-list">
                     <li><a class="main-nav-link" href="#about-me">За мен</a></li>
-                    <li><a class="main-nav-link" href="#">Качества</a></li>
-                    <li><a class="main-nav-link" href="#">Test</a></li>
-                    <li><a class="main-nav-link" href="#">Test</a></li>
+                    <li><a class="main-nav-link" href="#qualities">Качества</a></li>
+                    <li><a class="main-nav-link" href="#services">Услуги</a></li>
+                    <li><a class="main-nav-link" href="#cta">Контакти</a></li>
+                    <li>
+                        <button class="theme-switch">
+                            <ion-icon class="btn--icon" name="sunny-outline"></ion-icon>
+                            <ion-icon class="btn--icon" name="moon-outline"></ion-icon>
+                        </button>
+                    </li>
                 </ul>
             </nav>
         </header>
 
-        <body>
+        <main>
             <section class="section-hero">
                 <div class="hero">
                     <div class="hero-text-box">
@@ -47,35 +54,36 @@
                             уебсайтове с HTML и CSS<br> и функционални
                             софтуерни програми на C# <br> от основата до последния детайл.
                         </p>
-                        <a class="btn btn--full margin-right-sm margin-bottom-md" href="#">Свържи се с мен</a>
-                        <a class="btn btn--outline margin-bottom-md" href="#">Научи повече &dArr;</a>
+                        <a class="btn btn--full margin-right-sm margin-bottom-md" href="#cta">Свържи се с мен</a>
+                        <a class="btn btn--outline margin-bottom-md" href="#about-me">Научи повече &darr;</a>
                     </div>
 
                     <div class="hero-img-box">
-                        <img class="hero-img" src="img/hero-image.png" alt="Image for the hero section" />
+                        <img class="hero-img" src="img/hero-image.png" alt="Image for the hero section" width="1152"
+                            height="864" />
                     </div>
                     <ul class="stats">
                         <li>
                             <p class="stats-number">2026</p>
-                            <span class="stats-text">Started coding</span>
+                            <span class="stats-text">Започнах да програмирам</span>
                         </li>
                         <li>
                             <p class="stats-number">1</p>
-                            <span class="stats-text">certificate</span>
+                            <span class="stats-text">Сертификат</span>
                         </li>
                         <li>
                             <p class="stats-number">1</p>
-                            <span class="stats-text">Finished project</span>
+                            <span class="stats-text">Завършен проект</span>
                         </li>
                         <li>
                             <p class="stats-number">2</p>
-                            <span class="stats-text">Projects working on</span>
+                            <span class="stats-text">Активни проекта</span>
                         </li>
                     </ul>
                 </div>
             </section>
 
-            <section class="section-about-me" id="about-me">
+            <section id="about-me" class="section-about-me">
                 <div class="container">
                     <span class="subheading">За мен</span>
                     <h2 class="secondary-heading">Малко повече за мен и пътя ми в програмирането</h2>
@@ -83,7 +91,8 @@
                 <div class="container grid grid--2-cols">
                     <div class="profile-card">
                         <img class="profile-card-img" src="img/profile-card-img1.png"
-                            alt="profile card of Martin Donchev">
+                            data-light="img/profile-card-img1.png" data-dark="img/profile-card-img1-dark.png"
+                            alt="profile card of Martin Donchev" width="1358" height="448">
                         <div class="profile-card-content">
                             <p class="profile-card-title">Текущ стак</p>
                             <div class="profile-card-tags">
@@ -96,7 +105,8 @@
                                 <span class="tag">JavaScript</span>
                             </div>
                             <img class="profile-card-img" src="img/profile-card-img2.png"
-                                alt="profile card of Martin Donchev">
+                                data-light="img/profile-card-img2.png" data-dark="img/profile-card-img2-dark.png"
+                                alt="profile card of Martin Donchev" width="900" height="179">
                         </div>
                     </div>
                     <div class="about-me-description">
@@ -109,13 +119,13 @@
                             Най-голям опит имам с разработката на адаптивни уебсайтове с HTML и CSS. В момента
                             фокусът
                             ми е
-                            върху разширяване на уменията ми в облaстта на front-end уеб разработката и C#, както и
+                            върху разширяване на уменията ми в облaстта на front-end уеб разработката и програмиране на
+                            C#, както и
                             изграждане на солидни основи на
                             JavaScript.</p>
                         <p class="about-me-text">Мечтата ми е да стана full-stack developer и този сайт е първата ми
                             стъпка в тази посока.</p>
-                        <p class="about-me-text">Повече за прокетите, над които работя, може да видите в GitHub профила
-                            ми.</p>
+                        <p class="about-me-text">Повече за работата ми може да видите в моя GitHub профил.</p>
                         <a class="btn btn--full" target="_blank" href="https://github.com/Marti4ko">Към GitHub
                             <ion-icon name="arrow-up-right-box-outline"></ion-icon>
                         </a>
@@ -123,10 +133,11 @@
                 </div>
             </section>
 
-            <section class="section-qualities">
+            <section id="qualities" class="section-qualities">
                 <div class="container">
                     <span class="subheading">Качества</span>
-                    <h2 class="secondary-heading">Качества и принципи, на които базирам работната си етика</h2>
+                    <h2 class="secondary-heading">Качества и принципи, на които базирам работната си
+                        етика</h2>
                 </div>
                 <div class="container grid grid--3-cols grid--2-rows">
                     <div class="quality">
@@ -138,21 +149,24 @@
                     <div class="quality">
                         <ion-icon class="quality-icon" name="build-outline"></ion-icon>
                         <p class="quality-title">Инженерен подход</p>
-                        <p class="quality-text">Не търся най-бързото и лесно решение, стремежът ми е към създаване на
+                        <p class="quality-text">Не търся най-бързото и лесно решение, стремежът ми е към създаване
+                            на
                             устойчив код, лесен за надграждане в бъдеще.
                         </p>
                     </div>
                     <div class="quality">
                         <ion-icon class="quality-icon" name="trending-up-outline"></ion-icon>
                         <p class="quality-title">Жажда за знания</p>
-                        <p class="quality-text"> Надграждам уменията си всеки ден, като вярвам, че усъвършенстването е
+                        <p class="quality-text"> Надграждам уменията си всеки ден, като вярвам, че усъвършенстването
+                            е
                             най-важното качество в програмирането.
                         </p>
                     </div>
                     <div class="quality">
                         <ion-icon class="quality-icon" name="folder-outline"></ion-icon>
                         <p class="quality-title">Организираност</p>
-                        <p class="quality-text"> Поддържам ред както в структурата на файловете, така и в работния си
+                        <p class="quality-text"> Поддържам ред както в структурата на файловете, така и в работния
+                            си
                             процес, защото ясната организация води до по-качествен код.
                         </p>
                     </div>
@@ -174,7 +188,74 @@
                 </div>
             </section>
 
+            <section id="services" class="section-services">
+                <div class="container">
+                    <span class="subheading">Услуги</span>
+                    <h2 class="secondary-heading">Какво предлагам</h2>
+                </div>
+                <div class="container grid">
+                    <div class="service">
+                        <p class="service-num">01</p>
+                        <ion-icon class="service-icon" name="options-outline"></ion-icon>
+                        <div class="service-content">
+                            <p class="service-title">Адаптивни уебсайтове</p>
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">CSS Grid</span>
+                            <span class="tag">Flexbox</span>
+                            <p class="service-text"> Добре структурирани уебсайтове от нулата
+                                с HTML и CSS, които изглеждат и работят еднакво добре на смартфон, таблет, лаптоп и
+                                компютър.
+                            </p>
+                        </div>
+                    </div>
+                    <div id="service" class="service">
+                        <p class="service-num">02</p>
+                        <ion-icon class="service-icon" name="browsers-outline"></ion-icon>
+                        <div class="service-content">
+                            <p class="service-title">Landing страници</p>
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">CSS Animations</span>
+                            <span class="tag">JavaScript</span>
+                            <p class="service-text"> Бързи, едностранични сайтове за представяне на конкретен продукт,
+                                събитие, услуга или лично портфолио.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="service">
+                        <p class="service-num">03</p>
+                        <ion-icon class="service-icon" name="phone-portrait-outline"></ion-icon>
+                        <div class="service-content">
+                            <p class="service-title">Mобилна оптимизация</p>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">Media Queries</span>
+                            <p class="service-text"> Aдаптиране на съществуващи страници за мобилни устройства
+                                (смартфони и таблети).
+                            </p>
+                        </div>
+                    </div>
+                    <div class="service">
+                        <p class="service-num">04</p>
+                        <ion-icon class="service-icon" name="terminal-outline"></ion-icon>
+                        <div class="service-content">
+                            <p class="service-title">Поддръжка и обновяване</p>
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">Clean Code</span>
+                            <p class="service-text"> Добавяне на нови секции, форми за контакт, текстови промени и
+                                корекции по стиловете на статични сайтове.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
             <section id="cta" class="section-cta">
+                <div class="container">
+                    <span class="subheading">Контакти</span>
+                    <h2 class="secondary-heading">Попълнете формата или вижте социалните ми мрежи</h2>
+                </div>
                 <div class="container">
                     <div class="cta">
                         <div class="cta-text-box">
@@ -185,37 +266,67 @@
                                 проект.</p>
                             <form class="cta-form" action="#">
                                 <div>
-                                    <label for="full-name">Full Name</label>
-                                    <input id="full-name" type="text" placeholder="John Smith" required>
+                                    <label for="full-name">Имена</label>
+                                    <input id="full-name" type="text" placeholder="Иван Тодоров" required>
                                 </div>
                                 <div>
-                                    <label for="email">Email Address</label>
+                                    <label for="email">Имейл адрес</label>
                                     <input id="email" type="email" placeholder="me@example.com" required>
                                 </div>
-
-                                <div>
-                                    <label for="select-where">Where did you hear for us?</label>
-                                    <select id="select-where" required>
-                                        <option value="">Please choose one option:</option>
-                                        <option value="Friends and family">Friends and family</option>
-                                        <option value="YouTube">Youtube</option>
-                                        <option value="Instagram">Instagram</option>
-                                        <option value="Facebook">Facebook</option>
-                                        <option value="TikTok">TikTok</option>
-                                        <option value="Other">Other</option>
-                                    </select>
+                                <div class="full-width">
+                                    <label for="message">Съобщение</label>
+                                    <textarea id="message" rows="4"
+                                        placeholder="Разкажете ми повече за проекта или въпроса си..."
+                                        required></textarea>
                                 </div>
-                                <button class="btn btn--form">Sign up now</button>
+                                <button class="btn btn--form">Изпрати</button>
                             </form>
                         </div>
                         <div class="cta-img-box" role="img" aria-label="Woman enjoying food"></div>
                     </div>
                 </div>
             </section>
-        </body>
+        </main>
 
-        <footer>
-
+        <footer class="footer">
+            <div class="container grid grid--2-cols">
+                <div class="logo-col">
+                    <a class="logo-link footer-logo" href="#">
+                        Martin
+                        <br>Donchev
+                    </a>
+                    <ul class="social-links">
+                        <li><a class="social-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub профил"
+                                href="https://github.com/Marti4ko">
+                                <ion-icon aria-hidden="true" class="social-icon" name="logo-github"></ion-icon></a>
+                        </li>
+                        <li><a class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Изпрати имейл"
+                                href="mailto:martin.donchev2007@gmail.com">
+                                <ion-icon aria-hidden="true" class="social-icon" name="mail-outline"></ion-icon></a>
+                        </li>
+                        <li><a class="social-link" target="_blank" rel="noopener noreferrer"
+                                aria-label="Instagram профил" href="https://www.instagram.com/mrtn.donchev/">
+                                <ion-icon aria-hidden="true" class="social-icon" name="logo-instagram"></ion-icon></a>
+                        </li>
+                        <li><a class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Discord профил"
+                                href="https://discord.com/users/521301890965700618">
+                                <ion-icon aria-hidden="true" class="social-icon" name="logo-discord"></ion-icon></a>
+                        </li>
+                    </ul>
+                    <p class="copyright">&copy; <span class="year">2026</span> Martin Donchev. Всички права запазени.
+                    </p>
+                </div>
+                <nav class="nav-col">
+                    <p class="footer-heading">Навигация</p>
+                    <ul class="footer-nav">
+                        <li><a class="footer-links" href="#">Начало</a></li>
+                        <li><a class="footer-links" href="#about-me">За мен</a></li>
+                        <li><a class="footer-links" href="#qualities">Качества</a></li>
+                        <li><a class="footer-links" href="#services">Услуги</a></li>
+                        <li><a class="footer-links" href="#cta">Контакти</a></li>
+                    </ul>
+                </nav>
+            </div>
         </footer>
     </body>
 
