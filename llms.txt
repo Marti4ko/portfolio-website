@@ -1,0 +1,33 @@
+# Martin Donchev
+
+> Personal portfolio website of Martin Donchev, a 19-year-old beginner freelance developer from Pleven, Bulgaria, studying Informatics and Software Sciences at the Technical University of Sofia (TU-Sofia).
+
+Martin builds responsive websites from scratch using HTML5 and CSS3, as well as functional C# applications, and is currently expanding his skills in JavaScript with the goal of becoming a full-stack developer. He is open to collaborating on new projects (including free starter projects) to gain practical experience and grow his portfolio. The website is available in Bulgarian and English.
+
+## Site Sections
+
+- [Home](https://your-domain.com/): Overview, key milestones, and introduction.
+- [About Me](https://your-domain.com/#about-me): Background, education at TU-Sofia, current tech stack, and developer profile.
+- [Qualities](https://your-domain.com/#qualities): Core work principles — precision, engineering mindset, continuous learning, organization, analytical thinking, and communication.
+- [Services](https://your-domain.com/#services): Overview of web development services offered.
+- [Contact](https://your-domain.com/#cta): Contact form for project inquiries and collaboration requests.
+
+## Services
+
+- **Responsive Websites**: Websites built from scratch with HTML5, CSS3, CSS Grid, and Flexbox for desktop, tablet, and mobile devices.
+- **Landing Pages**: Fast, single-page websites for products, events, services, or personal portfolios using HTML5, CSS3, CSS Animations, and JavaScript.
+- **Mobile Optimization**: Adapting existing web pages for smartphones and tablets using CSS3 and Media Queries.
+- **Maintenance & Updates**: Adding new sections, contact forms, content updates, and style fixes for static websites.
+
+## Tech Stack
+
+- **Core**: HTML5, CSS3 (Grid, Flexbox, Media Queries, Animations), C#
+- **Currently Learning**: JavaScript
+- **Site Languages**: Bulgarian (`bg-BG`), English (`en`)
+
+## Contact & Profiles
+
+- [GitHub](https://github.com/Marti4ko): Public code repositories and projects.
+- [Email](mailto:martin.donchev2007@gmail.com): Direct contact at martin.donchev2007@gmail.com.
+- [Instagram](https://www.instagram.com/mrtn.donchev/): Personal Instagram profile.
+- [Discord](https://discord.com/users/521301890965700618): Direct Discord profile.

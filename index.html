@@ -3,10 +3,14 @@
 
     <head>
         <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
         <meta name="description" content="Martin Donchev is a beginner freelance developer, open to work and cooperate on new projects.
         Every new project is way to excel his skills and improve the overall quality of his work. For now he is open to work for free
         because his aim is to expand his portfolio and experience." />
+
+        <link rel="icon" href="content/icons/favicon-64x64.png">
+        <link rel="apple-touch-icon" href="content/icons/favicon-180x180.png">
+        <link rel="manifest" href="manifest.webmanifest">
 
         <link rel="stylesheet" href="CSS/general.css">
         <link rel="stylesheet" href="CSS/style.css">
@@ -20,31 +24,38 @@
 
         <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
         <script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"></script>
-        <script defer src="JS/darkMode.js"></script>
-        <script defer src="JS/yearUpdater.js"></script>
+        <script defer src="https://unpkg.com/smoothscroll-polyfill@0.4.4/dist/smoothscroll.min.js"></script>
+        <script defer src="JS/script.js"></script>
         <title>Martin Donchev</title>
     </head>
 
     <body>
         <header class="main-header">
-            <a class="logo-link" href="#">
-                Martin
-                <br>Donchev
-            </a>
-            <nav class="main-nav">
-                <ul class="main-nav-list">
-                    <li><a class="main-nav-link" href="#about-me">За мен</a></li>
-                    <li><a class="main-nav-link" href="#qualities">Качества</a></li>
-                    <li><a class="main-nav-link" href="#services">Услуги</a></li>
-                    <li><a class="main-nav-link" href="#cta">Контакти</a></li>
-                    <li>
-                        <button class="theme-switch" aria-label="Смяна на темата на сайта">
-                            <ion-icon class="btn--icon" aria-hidden="true" name="sunny-outline"></ion-icon>
-                            <ion-icon class="btn--icon" aria-hidden="true" name="moon-outline"></ion-icon>
-                        </button>
-                    </li>
-                </ul>
-            </nav>
+            <div class="flex-col">
+                <a class="logo-link" href="#">
+                    Martin
+                    <br>Donchev
+                </a>
+            </div>
+            <div class="flex-col flex">
+                <nav class="main-nav">
+                    <ul class="main-nav-list">
+                        <li><a class="main-nav-link" href="#about-me">За мен</a></li>
+                        <li><a class="main-nav-link" href="#qualities">Качества</a></li>
+                        <li><a class="main-nav-link" href="#services">Услуги</a></li>
+                        <li><a class="main-nav-link" href="#cta">Контакти</a></li>
+                        <li><button class="theme-switch" aria-label="Смяна на темата на сайта">
+                                <ion-icon class="btn--icon" aria-hidden="true" name="sunny-outline"></ion-icon>
+                                <ion-icon class="btn--icon" aria-hidden="true" name="moon-outline"></ion-icon>
+                            </button></li>
+                    </ul>
+                </nav>
+                <button class="lang-switch" type="button" aria-label="Превключи сайта на английски език">EN</button>
+                <button class="btn-mobile-nav" aria-label="Бутон на навигацията за мобилни устройства">
+                    <ion-icon class="icon-mobile-nav" name="menu-outline"></ion-icon>
+                    <ion-icon class="icon-mobile-nav" name="close-outline"></ion-icon>
+                </button>
+            </div>
         </header>
 
         <main>
@@ -155,7 +166,6 @@
                         </a>
                     </div>
                 </div>
-                </div>
             </section>
 
             <section id="qualities" class="section-qualities">
@@ -234,7 +244,7 @@
                             </p>
                         </div>
                     </div>
-                    <div id="service" class="service">
+                    <div class="service">
                         <p class="service-num">02</p>
                         <ion-icon class="service-icon" name="browsers-outline"></ion-icon>
                         <div class="service-content">
@@ -307,7 +317,7 @@
                                 <button class="btn btn--form">Изпрати</button>
                             </form>
                         </div>
-                        <div class="cta-img-box" role="img" aria-label="Woman enjoying food"></div>
+                        <div class="cta-img-box" role="img" aria-label="Анимиран аватар на Мартин Дончев"></div>
                     </div>
                 </div>
             </section>

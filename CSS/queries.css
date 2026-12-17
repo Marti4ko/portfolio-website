@@ -1,0 +1,367 @@
+/* rem и em в @media не зависят от font-size на html:
+   1rem = 1em = 16px */
+
+/* ********************************* */
+/* ПОД 1344px (По-малки десктопи)    */
+/* ********************************* */
+
+@media (max-width: 84em) {
+  .hero {
+    max-width: 120rem;
+    grid-template-rows: auto;
+  }
+
+  .heading-primary {
+    font-size: 4.4rem;
+  }
+}
+
+/* ********************************* */
+/* ПОД 1200px (Таблети в landscape)  */
+/* ********************************* */
+
+@media (max-width: 75em) {
+  html {
+    /* 9px / 16px = 56.25% */
+    font-size: 56.25%;
+  }
+
+  .grid {
+    row-gap: 4.8rem;
+    column-gap: 4.8rem;
+  }
+
+  .secondary-heading {
+    font-size: 3.2rem;
+  }
+
+  .main-header {
+    padding: 2.4rem 3.2rem;
+  }
+
+  .main-nav-list {
+    gap: 3.2rem;
+  }
+
+  .hero {
+    column-gap: 4.8rem;
+  }
+
+  .stats {
+    gap: 2.4rem;
+    flex-wrap: wrap;
+  }
+}
+
+/* ********************************* */
+/* ПОД 944px (Таблети)               */
+/* ********************************* */
+
+@media (max-width: 59em) {
+  html {
+    /* 8px / 16px = 50% */
+    font-size: 50%;
+  }
+
+  .grid--3-cols {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .grid--4-cols {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* 6-те карти в #qualities стават 3 реда при 2 колони */
+  .grid--2-rows {
+    grid-template-rows: repeat(3, 1fr);
+  }
+
+  .section-about-me,
+  .section-services {
+    padding: 8rem 0;
+  }
+
+  .section-cta {
+    padding: 4.8rem 0 9.6rem 0;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 0 6.4rem;
+    gap: 4.8rem;
+  }
+
+  .hero-text-box,
+  .hero-img-box {
+    text-align: center;
+  }
+
+  /* Премахва ръчните нови редове в параграфа, за да се пренася естествено */
+  .hero-description br {
+    display: none;
+  }
+
+  .hero-img {
+    width: 60%;
+  }
+
+  .stats {
+    justify-content: center;
+    gap: 3.2rem;
+  }
+
+  .cta {
+    grid-template-columns: 3fr 2fr;
+  }
+
+  .cta-text-box {
+    padding: 4.8rem;
+  }
+
+  .cta-form {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-nav {
+    flex-wrap: wrap;
+    row-gap: 1.6rem;
+  }
+
+  /* ========================================================= */
+  /* МОБИЛНА НАВИГАЦИЯ:                                        */
+  /* Тук трябва да бъде вмъкнат кодът за мобилната навигация   */
+  /* ========================================================= */
+
+  .btn-mobile-nav {
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .lang-switch {
+    z-index: 1000;
+  }
+
+  .main-nav {
+    background-color: var(--tint-1);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    transform: translateX(100%);
+    z-index: 999;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.5s;
+
+    opacity: 0;
+    pointer-events: none;
+    visibility: hidden;
+  }
+
+  .nav-open .main-nav {
+    opacity: 1;
+    pointer-events: auto;
+    visibility: visible;
+    transform: translateX(0);
+  }
+
+  .nav-open .icon-mobile-nav[name="close-outline"] {
+    display: block;
+  }
+
+  .nav-open .icon-mobile-nav[name="menu-outline"] {
+    display: none;
+  }
+
+  .main-nav-list {
+    flex-direction: column;
+    gap: 4.8rem;
+  }
+
+  .main-nav-link:link,
+  .main-nav-link:visited {
+    font-size: 2.4rem;
+  }
+}
+
+/* ********************************* */
+/* ПОД 704px (Малки таблети)         */
+/* ********************************* */
+
+@media (max-width: 44em) {
+  .grid--2-cols,
+  .grid--3-cols,
+  .grid--4-cols {
+    grid-template-columns: 1fr;
+  }
+
+  .grid--2-rows {
+    grid-template-rows: auto;
+  }
+
+  .secondary-heading {
+    font-size: 3rem;
+    margin-bottom: 3.2rem;
+  }
+
+  .hero {
+    padding: 0 3.2rem;
+  }
+
+  .profile-card {
+    max-width: 56rem;
+    width: 100%;
+    justify-self: center;
+  }
+
+  .section-services .grid {
+    row-gap: 3.2rem;
+  }
+
+  .cta {
+    grid-template-columns: 1fr;
+  }
+
+  .cta-img-box {
+    height: 32rem;
+    grid-row: 1;
+  }
+
+  .footer .grid {
+    row-gap: 4.8rem;
+  }
+}
+
+/* ********************************* */
+/* ПОД 544px (Смартфони)             */
+/* ********************************* */
+
+@media (max-width: 34em) {
+  .container {
+    padding: 0 2.4rem;
+  }
+
+  .grid {
+    row-gap: 3.6rem;
+  }
+
+  .main-header {
+    padding: 2.4rem;
+  }
+
+  .flex-col {
+    gap: 1rem;
+  }
+
+  .heading-primary {
+    font-size: 3.6rem;
+  }
+
+  .secondary-heading {
+    font-size: 2.6rem;
+  }
+
+  .section-hero {
+    padding: 2.4rem 0 6.4rem 0;
+  }
+
+  .hero {
+    padding: 0 2.4rem;
+  }
+
+  .hero-img {
+    width: 85%;
+  }
+
+  .hero-text-box .btn,
+  .hero-text-box .btn:link,
+  .hero-text-box .btn:visited {
+    display: block;
+    width: 100%;
+    max-width: 32rem;
+    margin-left: auto;
+    margin-right: auto !important;
+  }
+
+  .hero-text-box .btn.margin-bottom-md {
+    margin-bottom: 1.6rem;
+  }
+
+  .hero-text-box .btn--outline.margin-bottom-md {
+    margin-bottom: 3.2rem;
+  }
+
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2.4rem;
+    justify-items: center;
+  }
+
+  .stats-text {
+    font-size: 1.3rem;
+  }
+
+  .section-about-me,
+  .section-qualities,
+  .section-services {
+    padding: 6.4rem 0;
+  }
+
+  .profile-card-userbox {
+    gap: 1.6rem;
+  }
+
+  .profile-card-tags {
+    flex-wrap: wrap;
+  }
+
+  .section-services .grid {
+    row-gap: 2.4rem;
+  }
+
+  .service {
+    grid-template-columns: auto 1fr;
+    gap: 1.6rem;
+    padding: 2rem;
+  }
+
+  .service-icon {
+    justify-self: end;
+  }
+
+  .service-content {
+    grid-column: 1 / -1;
+  }
+
+  .service-content .tag {
+    margin-bottom: 0.6rem;
+  }
+
+  .section-cta {
+    padding: 3.2rem 0 8rem 0;
+  }
+
+  .cta-text-box {
+    padding: 3.2rem 2.4rem;
+  }
+
+  .cta .heading-secondary {
+    font-size: 2.6rem;
+    margin-bottom: 2.4rem;
+  }
+
+  .cta-text {
+    font-size: 1.6rem;
+    margin-bottom: 3.2rem;
+  }
+
+  .cta-img-box {
+    height: 26rem;
+  }
+}

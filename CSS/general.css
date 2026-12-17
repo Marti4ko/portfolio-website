@@ -54,12 +54,14 @@
   --white: #fff;
   --white-s: #fff;
   --grey-df: #dfdfdf;
+  --grey-9: #999;
   --grey-7: #777;
   --grey-59: #595959;
   --grey-5: #555;
   --h1: #555;
   --grey-4: #444;
   --grey-3: #333;
+  --service-shadow: 0 2.4rem 4.8rem rgba(0, 0, 0, 0.075);
 }
 
 /* ================= */
@@ -82,6 +84,7 @@
   --h1: #f5f8ff;
   --grey-4: #e9ecef;
   --grey-3: #f8f9fa;
+  --service-shadow: none;
 }
 
 /* ===================== */
@@ -101,6 +104,7 @@
 
 html {
   font-size: 62.5%;
+  overflow-x: hidden;
 }
 
 body {
@@ -108,12 +112,15 @@ body {
   font-weight: 400;
   line-height: 1;
   color: var(--grey-5);
+  overflow-x: hidden;
 }
 
 .container {
   max-width: 120rem;
   margin: 0 auto;
   padding: 0 3.2rem;
+  padding-left: max(3.2rem, calc(1.6rem + env(safe-area-inset-left, 0px)));
+  padding-right: max(3.2rem, calc(1.6rem + env(safe-area-inset-right, 0px)));
 }
 
 .grid {
@@ -170,7 +177,7 @@ body {
   text-transform: uppercase;
   color: var(--shade-1);
   margin-bottom: 1.6rem;
-  letter-spacing: 0.75;
+  letter-spacing: 0.75px;
 }
 
 .btn,
@@ -219,7 +226,7 @@ body {
 
 .btn--form {
   grid-column: 1 / -1;
-  background-color: var(--shade-2);
+  background-color: var(--shade-3);
   color: var(--white-s);
 }
 

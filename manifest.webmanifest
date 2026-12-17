@@ -1,0 +1,22 @@
+{
+  "name": "Martin Donchev",
+  "short_name": "MD",
+  "description": "Personal portfolio of Martin Donchev",
+  "start_url": "./index.html",
+  "id": "./index.html",
+  "icons": [
+    {
+      "src": "content/icons/favicon-192x192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "content/icons/favicon-512x512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "theme_color": "#11141d",
+  "background_color": "#11141d",
+  "display": "standalone"
+}
