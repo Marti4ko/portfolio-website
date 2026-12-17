@@ -108,6 +108,7 @@
   .stats {
     justify-content: center;
     gap: 3.2rem;
+    text-align: center;
   }
 
   .cta {

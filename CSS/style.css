@@ -159,6 +159,7 @@
 
 .stats {
   display: flex;
+  align-items: center;
   gap: 4.8rem;
   list-style: none;
   grid-column: 1 / -1;
