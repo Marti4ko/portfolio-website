@@ -149,6 +149,56 @@
   border-radius: 11px;
 }
 
+.page-tab {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8rem;
+  border-bottom: 1px solid var(--grey-df);
+}
+
+.page-tab span {
+  font-size: 1.4rem;
+}
+
+.page-tab .flex {
+  gap: 0.8rem;
+}
+
+.profile-card-colors {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.--red,
+.--orange,
+.--green {
+  content: "";
+  width: 1.2rem;
+  height: 1.2rem;
+  border-radius: 50%;
+}
+
+.--red {
+  background-color: red;
+}
+
+.--orange {
+  background-color: orange;
+}
+
+.--green {
+  background-color: rgb(38, 158, 38);
+}
+
+.dots {
+  font-size: 2rem;
+  color: var(--grey-7);
+}
+
 .profile-card {
   border: 1px solid var(--grey-df);
   box-shadow: 0 2.4rem 4.8rem rgba(0, 0, 0, 0.075);
@@ -158,14 +208,39 @@
   transition: all 0.3s;
   display: flex;
   flex-direction: column;
-  row-gap: 1.2rem;
+}
+
+.profile-card-userbox {
+  border-bottom: 1px solid var(--grey-df);
+  padding: 2rem 0;
+  justify-content: start;
+  gap: 2.4rem;
+}
+
+.profile-card-textbox {
+  line-height: 1.5;
+}
+
+.username {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: var(--grey-3);
+}
+.userinfo {
+  font-size: 1.4rem;
+  font-weight: 500;
+  color: var(--grey-59);
 }
 
 .profile-card-img {
   width: 100%;
   height: auto;
-  display: block;
-  border-bottom: 1px solid var(--grey-df);
+  display: inline-block;
+}
+
+.profile-card-userbox .profile-card-img {
+  height: 5.6rem;
+  width: 5.6rem;
 }
 
 .profile-card-img:last-child {
@@ -180,10 +255,10 @@
 }
 
 .profile-card-content {
-  padding: 1.6rem 2.4rem;
+  padding: 0 2rem;
 }
 
-.profile-card-title {
+.profile-card-subheading {
   font-size: 2rem;
   font-weight: 600;
   margin-top: 1.6rem;
@@ -199,7 +274,7 @@
 /* Section qualities */
 
 .section-qualities {
-  background-color: var(--shade-3);
+  background-color: var(--shade-2);
   padding: 7.2rem 0;
 }
 
@@ -334,7 +409,7 @@
       rgba(67, 95, 209, 0.46),
       rgba(74, 99, 199, 0.42)
     ),
-    url(../img/cta-image.jpg);
+    url(../content/img/cta-image.jpg);
   background-size: cover;
   background-position: center;
 }

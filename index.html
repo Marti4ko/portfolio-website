@@ -10,6 +10,7 @@
 
         <link rel="stylesheet" href="CSS/general.css">
         <link rel="stylesheet" href="CSS/style.css">
+        <link rel="stylesheet" href="CSS/queries.css">
 
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,7 +20,8 @@
 
         <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
         <script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"></script>
-        <script defer src="JS/darkmode.js"></script>
+        <script defer src="JS/darkMode.js"></script>
+        <script defer src="JS/yearUpdater.js"></script>
         <title>Martin Donchev</title>
     </head>
 
@@ -36,9 +38,9 @@
                     <li><a class="main-nav-link" href="#services">Услуги</a></li>
                     <li><a class="main-nav-link" href="#cta">Контакти</a></li>
                     <li>
-                        <button class="theme-switch">
-                            <ion-icon class="btn--icon" name="sunny-outline"></ion-icon>
-                            <ion-icon class="btn--icon" name="moon-outline"></ion-icon>
+                        <button class="theme-switch" aria-label="Смяна на темата на сайта">
+                            <ion-icon class="btn--icon" aria-hidden="true" name="sunny-outline"></ion-icon>
+                            <ion-icon class="btn--icon" aria-hidden="true" name="moon-outline"></ion-icon>
                         </button>
                     </li>
                 </ul>
@@ -59,8 +61,8 @@
                     </div>
 
                     <div class="hero-img-box">
-                        <img class="hero-img" src="img/hero-image.png" alt="Image for the hero section" width="1152"
-                            height="864" />
+                        <img class="hero-img" src="content/img/hero-image.png" alt="Снимка на hero секцията"
+                            width="1152" height="864" />
                     </div>
                     <ul class="stats">
                         <li>
@@ -90,23 +92,45 @@
                 </div>
                 <div class="container grid grid--2-cols">
                     <div class="profile-card">
-                        <img class="profile-card-img" src="img/profile-card-img1.png"
-                            data-light="img/profile-card-img1.png" data-dark="img/profile-card-img1-dark.png"
-                            alt="profile card of Martin Donchev" width="1358" height="448">
+                        <div class="page-tab">
+                            <div class="flex">
+                                <ul class="profile-card-colors">
+                                    <li class="--red"></li>
+                                    <li class="--orange"></li>
+                                    <li class="--green"></li>
+                                </ul>
+                                <img class="my-icon" src="content/icons/csharp.svg" alt="Иконката на C#" height="24px"
+                                    width="24px" />
+                                <span>martin_profile.cs</span>
+                            </div>
+                            <div class="flex">
+                                <ion-icon class="dots" name="ellipsis-horizontal"></ion-icon>
+                            </div>
+                        </div>
                         <div class="profile-card-content">
-                            <p class="profile-card-title">Текущ стак</p>
+                            <div class="profile-card-userbox flex">
+                                <img class="profile-card-img" src="content/img/avatar-light.png"
+                                    data-light="content/img/avatar-light.png" data-dark="content/img/avatar-dark.png"
+                                    alt="профил карта на Мартин Дончев" width="2048" height="2048">
+                                <div class="profile-card-textbox">
+                                    <p class="username">Мартин Дончев</p>
+                                    <p class="userinfo">Начинаещ програмист | Студент, ТУ-София | 19 г.</p>
+                                </div>
+                            </div>
+                            <p class="profile-card-subheading">Текущ стак</p>
                             <div class="profile-card-tags">
                                 <span class="tag">HTML5</span>
                                 <span class="tag">CSS3</span>
                                 <span class="tag">C#</span>
                             </div>
-                            <p class="profile-card-title">В момента уча</p>
+                            <p class="profile-card-subheading">В момента уча</p>
                             <div class="profile-card-tags">
                                 <span class="tag">JavaScript</span>
                             </div>
-                            <img class="profile-card-img" src="img/profile-card-img2.png"
-                                data-light="img/profile-card-img2.png" data-dark="img/profile-card-img2-dark.png"
-                                alt="profile card of Martin Donchev" width="900" height="179">
+                            <img class="profile-card-img" src="content/img/profile-card-img-light.png"
+                                data-light="content/img/profile-card-img-light.png"
+                                data-dark="content/img/profile-card-img-dark.png" alt="профил карта на Мартин Дончев"
+                                width="900" height="179">
                         </div>
                     </div>
                     <div class="about-me-description">
@@ -130,6 +154,7 @@
                             <ion-icon name="arrow-up-right-box-outline"></ion-icon>
                         </a>
                     </div>
+                </div>
                 </div>
             </section>
 
