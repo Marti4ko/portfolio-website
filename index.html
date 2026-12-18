@@ -294,22 +294,24 @@
                             </h2>
                             <p class="cta-text">Попълни формата и нека още днес да започнем да работим върху твоя бъдещ
                                 проект.</p>
-                            <form class="cta-form" action="#">
+                            <form class="cta-form" action="https://api.web3forms.com/submit" method="POST">
+                                <input type="hidden" name="access_key" value="47620390-8b41-49f9-9c51-7e39a21bf2ec">
+                                <input type="checkbox" name="botcheck" style="display: none;">
                                 <div>
                                     <label for="full-name">Имена</label>
-                                    <input id="full-name" type="text" placeholder="Иван Тодоров" required>
+                                    <input id="full-name" type="text" name="name" placeholder="Иван Тодоров" required>
                                 </div>
                                 <div>
                                     <label for="email">Имейл адрес</label>
-                                    <input id="email" type="email" placeholder="me@example.com" required>
+                                    <input id="email" type="email" name="email" placeholder="me@example.com" required>
                                 </div>
                                 <div class="full-width">
                                     <label for="message">Съобщение</label>
-                                    <textarea id="message" rows="4"
+                                    <textarea id="message" name="message" rows="4"
                                         placeholder="Разкажете ми повече за проекта или въпроса си..."
                                         required></textarea>
                                 </div>
-                                <button class="btn btn--form">Изпрати</button>
+                                <button class="btn btn--form" type="submit">Изпрати</button>
                             </form>
                         </div>
                         <div class="cta-img-box" role="img" aria-label="Анимиран аватар на Мартин Дончев"></div>
