@@ -437,7 +437,6 @@
     var(--shade-2)
   );
   overflow: hidden;
-  filter: brightness(0.85);
 }
 
 .cta-text-box {
@@ -491,7 +490,7 @@
   font-size: 1.8rem;
   padding: 1.2rem;
   font-family: inherit;
-  color: var(--grey-5);
+  color: var(--tint-1);
   border: none;
   background-color: var(--white);
   border-radius: 9px;
@@ -511,7 +510,7 @@
 
 .cta *:focus {
   outline: none;
-  box-shadow: 0 0 0 0.8rem rgba(253, 242, 233, 0.5) !important;
+  box-shadow: 0 0 0 0.8rem rgb(253, 242, 233) !important;
 }
 
 /* Footer */
